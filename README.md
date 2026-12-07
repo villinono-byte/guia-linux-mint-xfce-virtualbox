@@ -52,11 +52,11 @@ Esta guía explica cómo crear una máquina virtual e instalar **Linux Mint Xfce
 ## Problemas habituales
 
 - **No aparece el instalador:** revisa en **Configuración → Almacenamiento** que la ISO esté montada en la unidad óptica de la MV.
-    ![no-aparece-instalador-mv](bienvenida-mint-mv.png)
+    ![no-aparece-instalador-mv](no-aparece-instalador-mv.png)
   
 - **Al reiniciar vuelve al escritorio temporal:** retira la ISO y reinicia desde el disco virtual.
 - **Mint no tiene conexión:** revisa en **Configuración → Red** que el adaptador esté habilitado, en modo **NAT** y con el cable virtual conectado.
-   ![sin-conexion-mv](bienvenida-mint-mv.png)
+   ![sin-conexion-mv](sin-conexion-mv.png)
 
 
 
