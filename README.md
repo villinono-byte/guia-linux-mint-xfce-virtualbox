@@ -28,5 +28,39 @@ Esta guía explica cómo crear una máquina virtual e instalar **Linux Mint Xfce
 
 6. Inicia la máquina y elige **Iniciar**. Se abrirá un escritorio temporal desde la ISO. Haz doble clic en la segunda opción: **Start Linux Mint (in compatibility mode)**, y espera que se cargue Mint.
 
-   ![Menu de arranque Mint en VirtualBox](Menu-arranque-mint-mv.png) 
+   ![Menu de arranque Mint en VirtualBox](Menu-arranque-mint-mv.png)
+   ![Inicio Linux Mint](inicio-mint-mv.png)
+   
+8. Haz doble clic en el icono **Install Linux Mint**. Se abrira el asistente de instalación de Mint. Selecciona el idioma, la distribución de teclado y pulsa **Continuar**.
+10. Selecciona **Borrar disco e instalar Linux Mint** solo después de comprobar que estás dentro de VirtualBox y que el único disco conectado a la VM es el VDI nuevo de 30 GB. El instalador formateará ese archivo de disco virtual, no los discos físicos del PC. Tranquilo, borrara e instalará Mint en el disco duro virtual de VirtualBox. Pulsa **Instalar Ahora** y **Continuar** en la siguiente ventana. 
+
+   ![Borrar disco e instalar mint](instalar-ahora-mv.png)
+   ![continuar-instalacion-mint-mv](continuar-instalacion-mint-mv.png)
+
+12. Continuar la instalación elijiendo ubicación y creando usuario y contraseña. 
+    
+   ![usuario-contraseña-mv](usuario-mv.png)
+
+13. Deja que termine la instalación. Reinicia la VM. Si te pide retirar el medio de instalación, expulsa la ISO de la unidad óptica virtual y pulsa **Intro**. Para expulsar la ISO, pulsa en Dispositivos>Unidades óptica>Remove Disk from Virtual Drive.
+  
+   ![reinicio-mv](reinicio-mv.png)
+
+14. Ya está creada la máquina virtual con Linux Mint Xfce instalado.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
