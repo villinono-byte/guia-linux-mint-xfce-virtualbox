@@ -34,8 +34,8 @@ Esta guía explica cómo crear una máquina virtual e instalar **Linux Mint Xfce
 8. Haz doble clic en el icono **Install Linux Mint**. Se abrira el asistente de instalación de Mint. Selecciona el idioma, la distribución de teclado y pulsa **Continuar**.
 10. Selecciona **Borrar disco e instalar Linux Mint** solo después de comprobar que estás dentro de VirtualBox y que el único disco conectado a la VM es el VDI nuevo de 30 GB. El instalador formateará ese archivo de disco virtual, no los discos físicos del PC. Tranquilo, borrara e instalará Mint en el disco duro virtual de VirtualBox. Pulsa **Instalar Ahora** y **Continuar** en la siguiente ventana. 
 
-   ![Borrar disco e instalar mint](instalar-ahora-mv.png)
-   ![continuar-instalacion-mint-mv](continuar-instalacion-mint-mv.png)
+   ![Borrar disco e instalar mint](instalar-ahora_mv.png)
+   ![continuar-instalacion-mint-mv](continuar_instalacion_mint_mv.png)
 
 12. Continuar la instalación elijiendo ubicación y creando usuario y contraseña. 
     
@@ -52,11 +52,11 @@ Esta guía explica cómo crear una máquina virtual e instalar **Linux Mint Xfce
 ## Problemas habituales
 
 - **No aparece el instalador:** revisa en **Configuración → Almacenamiento** que la ISO esté montada en la unidad óptica de la MV.
-    ![no-aparece-instalador-mv](bienvenida-mint-mv.png
+    ![no-aparece-instalador-mv](bienvenida-mint-mv.png)
   
 - **Al reiniciar vuelve al escritorio temporal:** retira la ISO y reinicia desde el disco virtual.
 - **Mint no tiene conexión:** revisa en **Configuración → Red** que el adaptador esté habilitado, en modo **NAT** y con el cable virtual conectado.
-   ![sin-conexion-mv](bienvenida-mint-mv.png
+   ![sin-conexion-mv](bienvenida-mint-mv.png)
 
 
 
