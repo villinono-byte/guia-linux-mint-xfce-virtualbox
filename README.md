@@ -41,11 +41,14 @@ Esta guía explica cómo crear una máquina virtual e instalar **Linux Mint Xfce
     
    ![usuario-contraseña-mv](usuario-mv.png)
 
-13. Deja que termine la instalación. Reinicia la VM. Si te pide retirar el medio de instalación, expulsa la ISO de la unidad óptica virtual y pulsa **Intro**. Para expulsar la ISO, pulsa en Dispositivos>Unidades óptica>Remove Disk from Virtual Drive.
+13. Deja que termine la instalación. Reinicia y si te pide retirar el medio de instalación, expulsa la ISO de la unidad óptica virtual y pulsa **Intro**. Para expulsar la ISO, pulsa en Dispositivos>Unidades óptica>Remove Disk from Virtual Drive.
   
    ![reinicio-mv](reinicio-mv.png)
 
 14. Ya está creada la máquina virtual con Linux Mint Xfce instalado.
+
+   ![bienvenida-mint-mv](bienvenida-mint-mv.png)
+
 
 
 
